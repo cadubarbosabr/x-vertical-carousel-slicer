@@ -1,5 +1,14 @@
 # X Vertical Carousel Slicer
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3.x%20%2B%20Pillow-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3" />
+  <img src="https://img.shields.io/badge/Slices-4%20to%2020-0e75b6?style=flat-square" alt="4 to 20 slices" />
+  <img src="https://img.shields.io/badge/Grok%20Plugin-xAI%20Marketplace-000000?style=flat-square" alt="Grok Plugin" />
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License" />
+  </a>
+</p>
+
 Transforms a single image into a ZIP containing **exactly 20 vertical slices** optimized for X (Twitter) carousel posts.
 
 When the 20 images are posted in numerical order (`part_01.jpg` → `part_20.jpg`), users can swipe through the carousel and reconstruct the original continuous image.
